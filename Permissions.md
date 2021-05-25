@@ -1,4 +1,4 @@
-User permissions:
+User permissions:  
 `/crp` requires `crp.commands.user.crp`  
 `/skills` requires `crp.commands.user.skills`  
 `/croll` requires `crp.commands.user.croll`  
