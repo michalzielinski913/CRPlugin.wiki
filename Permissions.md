@@ -6,5 +6,5 @@ User permissions:
 `/mroll` requires `crp.commands.user.mroll`  
 `/sroll` requires `crp.commands.user.sroll`  
 
-Mod permissions:
+Mod permissions:  
 `/skill` requires `crp.commands.mod.skill`
