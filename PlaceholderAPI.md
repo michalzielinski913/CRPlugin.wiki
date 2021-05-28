@@ -1,4 +1,5 @@
 Plugin allows to use PlaceholderAPI in order for skill display.
+Plugin does not require external dependency using ecloud, It works out of the box.
 General syntax is: "%crp_SKILL%"
 
 For combat:  
